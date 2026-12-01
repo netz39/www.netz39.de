@@ -12,4 +12,4 @@ tags:
 title: Softwerke-Stammtisch
 ---
 
-Am Freitag dem 11. Dezember 2026 findet der Stammtisch der Softwerke Magdeburg e. V. bei uns im Space statt!
+Am kommenden Freitag laden wir wieder ein zum monatlichen offenen Softwerke-Stammtisch. Dieses Mal habt ihr euch gewünscht, dass wir über GPS-Tracking und FOSS sprechen. Wir bringen euch deshalb ein Anschauungsbeispiel mit und jede Menge Erfahrungsberichte zu IoT-Anwendungen. Hast du auch etwas zu berichten? Oder bist du neugierig auf die Erzählungen? Dann komm dazu zum Snacken und Schnacken am Freitag, 11. Dezember, wie immer ab 19:30 Uhr in der Sofa-Ecke im [@Netz39](https://machteburch.social/@Netz39)!
